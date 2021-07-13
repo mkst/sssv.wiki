@@ -47,7 +47,7 @@ We need to extract the rodata for this file, this will allow splat to generate a
 
 rodata is aligned to 0x10 (16) so we can search back through memory to try to identify the start of the rodata for this file. Note that rodata includes floats/doubles/strings/jump tables/more.
 
-<< its not trivial to find the start/end of rodata, you can look through the assembly to determine whether you've reached the start/end (i.e. is this memory address referenced by a function in a file before/after the current one).
+> It's not trivial to find the start/end of rodata, you can look through the assembly to determine whether you've reached the start/end (i.e. is this memory address referenced by a function in a file before/after the current one).
 
 Assuming you've found the start and end of the rodata, you can update the splat configuration:
 
@@ -81,12 +81,22 @@ Once you've got the function matching according to `asm-differ`, you'll need to 
 
 When you run `make` the result may still not `OK`. You may need to juggle the case statements around until you get the match.
 
+### Checking rodata generated 
 
+You can dump out the `.rodata` section of a given object, e.g.
+```
+mips-linux-gnu-objcopy -O binary --only-section .rodata build/src.us/overlay2_739290.c.o rodata.o
+```
+You can then sanity check the offsets, e.g.
+```
+xxd rodata.o
+00000000: 0000 0880 0000 08d4 0000 08ac 0000 08d4  ................
+00000010: 0000 08d4 0000 08d4 0000 08d4 0000 08d4  ................
+00000020: 0000 08d4 0000 08d4 0000 08d4 0000 08d4  ................
+00000030: 0000 08d4 0000 08d4 0000 08d4 0000 08d4  ................
+00000040: 0000 08d4 0000 08d4 0000 08d4 0000 08d4  ................
+00000050: 0000 08d4 0000 08d4 0000 08d4 0000 0000  ................
+```
 
-
-
-
-
-
-
-
+## Extra notes
+- If you find your switch being given an offset e.g. `switch(SOME_VAR - 10)`, this means that the first `case` starts at `10`, so you can *either* keep the subtraction as part of the `switch` check, or remove it and then add the difference to each `case` statement
