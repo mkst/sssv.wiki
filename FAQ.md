@@ -1,6 +1,14 @@
+**When will this be finished?!**
+
+Excellent question. Short answer: years (and years!). It's pretty much just me working on it, in my spare time... and it can be quite a grind.
+
+**If this is a decompilation, why do I need to provide the ROM?**
+
+This repo only contains the (partial) source code for the game, it does **not** include any of the game assets such as music, textures, character models, levels etc. This is a deliberate decision with the hope that we can avoid any Copyright claims.
+
 **What about Evo's Space Adventures?**
 
-PlayStation decompilation is much less mature than N64. It would be interesting to see whether there is any shared code.
+PlayStation decompilation is much less mature than N64. It would be interesting to see whether there is any shared code - there is definitely shared data, for example the language files are almost exactly the same between N64/PlayStation.
 
 Here is a script to extract the `sv.wad` file from ESA:
 
