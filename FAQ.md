@@ -8,7 +8,9 @@ This repo only contains the (partial) source code for the game, it does **not** 
 
 **What about Evo's Space Adventures?**
 
-PlayStation decompilation is much less mature than N64. It would be interesting to see whether there is any shared code - there is definitely shared data, for example the language files are almost exactly the same between N64/PlayStation.
+~~PlayStation decompilation is much less mature than N64. It would be interesting to see whether there is any shared code - there is definitely shared data, for example the language files are almost exactly the same between N64/PlayStation.~~
+
+See the (very WIP) [ESA Decomp](https://github.com/mkst/esa). There is both shared code and data (language data + level data as a minimum)
 
 Here is a script to extract the `sv.wad` file from ESA:
 
