@@ -1,14 +1,20 @@
 Work in progress, ESA level data vs SSSV:
-```
-level01.cam SMASHING_START_13.bin   # same data but file is padded 
-level01.can SMASHING_START_1.bin    # same data but file is padded + endian swapped
-level01.cha SMASHING_START_3.bin or SMASHING_START_7.bin # same data but file is padded ?
-level01.cmd SMASHING_START_4.bin    # same
-level01.cob SMASHING_START_0.bin    # same data but file is padded 
-level01.dat SMASHING_START_12.bin   # same
-level01.joi SMASHING_START_2.bin    # same data but file is padded  + endian swapped
-level01.map SMASHING_START_9.bin    # from EU rom?
-level01.mat SMASHING_START_11.bin   # same
-level01.paf SMASHING_START_6.bin    # same data but file is padded 
-level01.rng SMASHING_START_5.bin    # same data but file is padded 
-```
+
+| DataType | Extension | Description | SSSV vs ESA |
+|:--------:|:---------:|:------------|:------------|
+| 0  | cob | objects (**c ob**jects) | same data but file is padded |
+| 1  | can | animals (**c an**inals) | same data but file is padded + endian swapped |
+| 2  | joi | link objects/animals together? | same data but file is padded  + endian swapped |
+| 3  |  -  | end of data?                   | n/a  |
+| 4  | cmd | game script?                   | same |
+| 5  | rng | ?                              | same data but file is padded |
+| 6  | paf | waypoints/pathfinder           | same data but file is padded |
+| 7  | cha | ?                              | same data but file is padded |
+| 8  |  -  | ignored                        | n/a |
+| 9  | map | ?                              | taken from EU ROM |
+| 10 |  -  | ?                              | n/a
+| 11 | mat | ?                              | same |
+| 12 | dat | ?                              | same |
+| 13 | cam | ?                              | same data but file is padded 
+| 14 |  -  | ?                              | n/a
+| 15 |  -  | ?                              | n/a
