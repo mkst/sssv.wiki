@@ -24,7 +24,13 @@ make decompress
 
 python3 tools/level2json.py rnc/assets/levels/SMASHING_START.bin rnc/assets/levels/
 
+# < edit the json in a text editor >
+
 python3 tools/json2level.py rnc/assets/levels/SMASHING_START.json rnc/assets/levels/
 
 python3 tools/pack_level.py rnc/assets/levels/ rnc/assets/levels/SMASHING_START.bin
+
+cp rnc/assets/levels/SMASHING_START.rnc assets/levels/SMASHING_START.bin
+
+make
 ```
