@@ -34,3 +34,21 @@ cp rnc/assets/levels/SMASHING_START.rnc assets/levels/SMASHING_START.bin
 
 make
 ```
+
+# Teleporter%
+
+```json
+        {
+            "id": 56, /* active teleporter */
+            "x": 3486,
+            "z": 1121,
+            "y": 384,
+            "unk8": 0,
+            "angle": 0,
+            "unkC": 11,
+            "scale": 6144,
+            "unk10": 14, /* change this to 0 */
+            "unk12": 0,
+            "unk14": 0
+        },
+```
