@@ -18,3 +18,13 @@ Work in progress, ESA level data vs SSSV:
 | 13 | cam | ?                              | same data but file is padded 
 | 14 |  -  | ?                              | n/a
 | 15 |  -  | ?                              | n/a
+
+```sh
+make decompress
+
+python3 tools/level2json.py rnc/assets/levels/SMASHING_START.bin rnc/assets/levels/
+
+python3 tools/json2level.py rnc/assets/levels/SMASHING_START.json rnc/assets/levels/
+
+python3 tools/pack_level.py rnc/assets/levels/ rnc/assets/levels/SMASHING_START.bin
+```
