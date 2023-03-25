@@ -8,4 +8,5 @@ There are a number of ways that you can contribute to this project; non-exhausti
     - Identifying and naming variables and struct offsets
     - Identifying all the different areas of the ROM
     - Naming all Sound Effects used in the game
+    - Naming all Object Ids in the game
  - Working towards the various [Milestones](https://github.com/mkst/sssv/wiki/Milestones)
