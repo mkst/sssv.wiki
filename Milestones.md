@@ -17,6 +17,7 @@ Below is a non-exhaustive list of project milestones
  - [ ] Fully match `lib` section
  - [ ] Fully match `overlay1` section
  - [ ] Fully match `overlay2` section
+ - [ ] Split out all Vtx/Gfx/Image data
  - [ ] Migrate all .rodata
  - [ ] Migrate all .data
  - [ ] Migrate all .bss
