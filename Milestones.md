@@ -21,6 +21,9 @@ Below is a non-exhaustive list of project milestones
  - [ ] Migrate all .rodata
  - [ ] Migrate all .data
  - [ ] Migrate all .bss
+   - [ ] Libultra .bss
+   - [ ] Overlay1 .bss
+   - [ ] Overlay2 .bss
 
 ## Bugs (US/1.0 ROM)
 
